@@ -19,6 +19,7 @@ export default function Header({ antalFavoriter }: HeaderProps) {
         <a href="#prylar">Prylar</a>
         <a href="#om-oss">Om oss</a>
       </nav>
+       <p className="header__favoriter" aria-live="polite">Favoriter: {antalFavoriter}</p>
     </header>
   );
 }
